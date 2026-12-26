@@ -1,0 +1,17 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.log
+
+# Flight logs and large binary telemetry
+*.tlog
+*.bin
+*.ulg
+*.log
+logs/raw/
